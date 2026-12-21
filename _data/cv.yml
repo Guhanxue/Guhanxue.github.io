@@ -4,20 +4,20 @@
     - name: Full Name
       value: Hanxue Gu
     - name: Email
-      value: hanxue.gu@duke.edu
+      value: hanxue.gu@ucsf.edu
     - name: Affiliation
-      value: Ph.D. Candidate, Duke University
+      value: Postdoctoral Scholar, UCSF Radiology and Biomedical Imaging
     - name: Languages
       value: English, Mandarin Chinese
     - name: Location
-      value: Durham, NC, USA
+      value: San Francisco, CA, USA
 
 - title: Education
   type: time_table
   contents:
     - title: Ph.D. in Electrical and Computer Engineering
       institution: Duke University, Durham, NC
-      year: 2020 - Present
+      year: 2020 - 2025
       description:
         - Advised by Prof. Maciej A. Mazurowski.
         - GPA 3.97 / 4.00
@@ -35,7 +35,7 @@
   contents:
     - title: Doctoral Researcher
       institution: Mazurowski Lab, Duke AI Health Spark Initiative, Duke University
-      year: 2020 - Present
+      year: 2020 - 2025
       description:
         - Research in deep learning for medical imaging, including foundation models, self-supervised learning, and clinical outcome prediction.
         - Developed SegmentAnyBone, SuperMask, and interpretable models for scoliosis, body composition, and fracture reconstruction.

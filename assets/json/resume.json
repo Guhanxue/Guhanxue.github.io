@@ -1,18 +1,18 @@
 {
   "basics": {
     "name": "Hanxue Gu",
-    "label": "Ph.D. Candidate in Electrical and Computer Engineering",
+    "label": "Postdoctoral Scholar, UCSF Radiology and Biomedical Imaging",
     "image": "",
-    "email": "hanxue.gu@duke.edu",
+    "email": "hanxue.gu@ucsf.edu",
     "phone": "+1 (919) 519-9793",
     "url": "https://Guhanxue.github.io",
-    "summary": "Ph.D. student at Duke University focusing on deep learning for medical imaging, including foundation models, clinical AI, and 3D reconstruction.",
+    "summary": "I develop and evaluate AI for medical imaging, with a focus on model adaptation, longitudinal imaging, and multimodal evaluation.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Durham",
+      "city": "San Francisco",
       "countryCode": "US",
-      "region": "North Carolina"
+      "region": "California"
     },
     "profiles": [
       {
@@ -22,8 +22,8 @@
       },
       {
         "network": "LinkedIn",
-        "username": "hanxue-gu",
-        "url": "https://www.linkedin.com/in/hanxue-gu/"
+        "username": "hanxue-gu-24882a22a",
+        "url": "https://www.linkedin.com/in/hanxue-gu-24882a22a/"
       }
     ]
   },
@@ -33,8 +33,8 @@
       "position": "Ph.D. Researcher",
       "url": "https://sites.duke.edu/mazurowski/",
       "startDate": "2020-09-01",
-      "endDate": "",
-      "summary": "Researching foundation models, medical image segmentation, self-supervised learning, and outcome prediction.",
+      "endDate": "2025-08-01",
+      "summary": "Researched foundation models, medical image segmentation, self-supervised learning, and outcome prediction.",
       "highlights": [
         "Developed SegmentAnyBone and SuperMask.",
         "Published in MIA, CVPR, MICCAI, MIDL.",
@@ -87,6 +87,13 @@
     }
   ],
   "awards": [
+    {
+      "title": "Best Poster, Imaging Research Symposium",
+      "date": "2026-11-05",
+      "awarder": "UCSF Radiology and Biomedical Imaging",
+      "url": "https://radiology.ucsf.edu/news/23rd-annual-imaging-research-symposium",
+      "summary": "Recognized for MedAdaptAgent."
+    },
     {
       "title": "National Scholarship (Top 1%, awarded 3 times)",
       "date": "2017, 2018, 2020",

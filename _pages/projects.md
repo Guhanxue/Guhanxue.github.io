@@ -2,10 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research on model adaptation, longitudinal imaging, and medical image analysis.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
 horizontal: false
 ---
 
