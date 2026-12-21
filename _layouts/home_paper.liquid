@@ -23,6 +23,7 @@
   <div class="paper-links">
     <a href="{{ paper_url }}">{% if paper_url contains 'openreview.net' %}OpenReview{% else %}Paper{% endif %}</a>
     {% if entry.arxiv %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>{% endif %}
+    {% if entry.website %}<a href="{{ entry.website }}">Results</a>{% endif %}
     {% if entry.code %}<a href="{{ entry.code }}">Code</a>{% endif %}
     <a href="{{ '/publications/' | relative_url }}#{{ entry.key }}">Details</a>
   </div>

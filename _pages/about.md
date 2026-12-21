@@ -28,7 +28,7 @@ directions:
       - [MedAdaptAgent, /projects/medadaptagent.html]
       - [CohortFlow, "https://openreview.net/forum?id=rzBrHpzNC4"]
 announcements:
-  limit: 3
+  limit: 4
 ---
 
 I develop AI that brings together medical images and clinical records to understand how disease progresses and predict patient outcomes.
