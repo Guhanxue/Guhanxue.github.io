@@ -1,72 +1,56 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+<div class="research-home">
+  <header class="intro">
+    <div class="bio">
+      <h1>{{ site.first_name }} {{ site.last_name }}<span>, PhD</span></h1>
+      <p class="appointment">Postdoctoral Scholar · <a href="https://radiology.ucsf.edu/people/hanxue-gu">UCSF Radiology and Biomedical Imaging</a></p>
+      {{ content }}
+      <nav class="profile-links" aria-label="Contact and profiles">
+        <a href="mailto:{{ site.data.socials.email | encode_email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
+        <a href="https://github.com/{{ site.data.socials.github_username }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+        <a href="{{ '/cv/' | relative_url }}"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>CV</a>
+      </nav>
+    </div>
+    <img src="{{ page.portrait | prepend: '/assets/img/' | relative_url }}" alt="Hanxue Gu" class="portrait" width="1412" height="1924">
   </header>
-
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
-    {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
-
-    <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
-    {% endif %}
-
-    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% include newsletter.liquid center=true %}
-    {% endif %}
-  </article>
+  <section aria-labelledby="directions">
+    <div class="section-heading">
+      <h2 id="directions">Research directions</h2>
+      <a href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="directions">
+      {% for topic in page.directions %}
+        <div class="direction">
+          <i class="fa-solid {{ topic.icon }}" aria-hidden="true"></i>
+          <h3>{{ topic.title }}</h3>
+          <p>{{ topic.description }}</p>
+          <div class="examples">
+            {% for example in topic.examples %}
+              <a href="{{ example[1] | relative_url }}">{{ example[0] }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+  <section aria-labelledby="updates">
+    <div class="section-heading">
+      <h2 id="updates">Recent news</h2>
+      <a href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">→</span></a>
+    </div>
+    {% include news.liquid limit=true %}
+  </section>
+  <section aria-labelledby="selected">
+    <div class="section-heading">
+      <h2 id="selected">Selected publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="home-papers">
+      {% bibliography --group_by none --template home_paper --query @*[selected=true]* %}
+    </div>
+  </section>
 </div>

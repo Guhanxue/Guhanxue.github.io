@@ -2,40 +2,35 @@
 layout: about
 title: about
 permalink: /
-subtitle: >-
-  Postdoctoral Scholar in Radiology and Biomedical Imaging, <a href="https://radiology.ucsf.edu/people/hanxue-gu">UCSF</a>
-
-profile:
-  align: right
-  image: hanxue_pic.JPG
-  image_circular: False # crops the image to make it circular
-  more_info: >
-    <p>hanxue (dot) gu (at) ucsf (dot) edu</p>
-    <p>San Francisco, California</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+portrait: hanxue_pic.JPG
+directions:
+  - title: Vision-language models
+    icon: fa-layer-group
+    description: I study how models interpret scans alongside clinical text and how to test whether their answers depend on the images.
+    examples:
+      - [RadThinking, "https://openreview.net/forum?id=PlTvk9ITIw"]
+      - [Oncology VQA, "https://arxiv.org/abs/2606.02809"]
+  - title: Longitudinal tracking
+    icon: fa-chart-line
+    description: I use scans taken over time to track disease progression, assess response to treatment, and forecast changes in anatomy.
+    examples:
+      - ["Patient, Place, Prior", /projects/longitudinal-imaging.html]
+      - [RT-Super, "https://papers.miccai.org/miccai-2026/0908-Paper4075.html"]
+  - title: Clinical outcome prediction
+    icon: fa-heart-pulse
+    description: I combine imaging biomarkers with clinical histories to predict outcomes such as complications after surgery.
+    examples:
+      - [Surgical risk prediction, "https://doi.org/10.1097/js9.0000000000005737"]
+  - title: Agentic AI systems
+    icon: fa-diagram-project
+    description: I build agents that plan experiments, adapt models to new hospitals, and help researchers define patient cohorts.
+    examples:
+      - [MedAdaptAgent, /projects/medadaptagent.html]
+      - [CohortFlow, "https://openreview.net/forum?id=rzBrHpzNC4"]
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  limit: 3
 ---
 
-I develop AI for medical imaging. My research brings together medical images, clinical text, and patient histories to study how disease changes over time and how AI can support clinical decisions.
+I develop AI that brings together medical images and clinical records to understand how disease progresses and predict patient outcomes.
 
-I earned my Ph.D. in Electrical and Computer Engineering at Duke University with [Maciej A. Mazurowski](https://sites.duke.edu/mazurowski/). At Duke, I worked on foundation models for segmentation and registration, 3D reconstruction, and image-based risk prediction. I earned my bachelor's degree at Zhejiang University and worked on optical image reconstruction at the [Martinos Center for Biomedical Imaging](https://www.martinos.org/).
-
-## Research directions
-
-- **Vision-language models.** I develop and evaluate models that interpret medical images alongside radiology reports and clinical text. I study whether their answers are grounded in the images. [Oncology visual question answering](https://arxiv.org/abs/2606.02809)
-- **Longitudinal imaging and disease tracking.** I use serial scans to track anatomical and disease changes, characterize treatment response, and forecast how findings may evolve. [Longitudinal breast MRI]({{ '/projects/longitudinal-imaging.html' | relative_url }})
-- **Clinical outcome prediction.** I combine imaging biomarkers with clinical data to estimate patient risk and predict outcomes. [Surgical risk prediction](https://arxiv.org/abs/2506.11996)
-- **Agentic AI systems.** I build agents that plan and carry out multi-step workflows for medical imaging and clinical research, including model adaptation and cohort curation. [MedAdaptAgent]({{ '/projects/medadaptagent.html' | relative_url }}) · [CohortFlow](https://arxiv.org/abs/2610.36100)
-
-[All projects]({{ '/projects/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Google Scholar](https://scholar.google.com/citations?user=aGjCpQUAAAAJ&hl=en)
+I earned my Ph.D. in Electrical and Computer Engineering at Duke University, advised by [Maciej A. Mazurowski](https://sites.duke.edu/mazurowski/). My earlier work at the [Martinos Center](https://www.martinos.org/) focused on optical image reconstruction. I received my bachelor's degree from Zhejiang University.
