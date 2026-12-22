@@ -2,35 +2,37 @@
 layout: about
 title: about
 permalink: /
-portrait: hanxue_pic.JPG
-directions:
-  - title: Vision-language models
-    icon: fa-layer-group
-    description: I study how models interpret scans alongside clinical text and how to test whether their answers depend on the images.
-    examples:
-      - [RadThinking, "https://openreview.net/forum?id=PlTvk9ITIw"]
-      - [Oncology VQA, "https://arxiv.org/abs/2606.02809"]
-  - title: Longitudinal tracking
-    icon: fa-chart-line
-    description: I use scans taken over time to track disease progression, assess response to treatment, and forecast changes in anatomy.
-    examples:
-      - ["Patient, Place, Prior", /projects/longitudinal-imaging.html]
-      - [RT-Super, "https://papers.miccai.org/miccai-2026/0908-Paper4075.html"]
-  - title: Clinical outcome prediction
-    icon: fa-heart-pulse
-    description: I combine imaging biomarkers with clinical histories to predict outcomes such as complications after surgery.
-    examples:
-      - [Surgical risk prediction, "https://doi.org/10.1097/js9.0000000000005737"]
-  - title: Agentic AI systems
-    icon: fa-diagram-project
-    description: I build agents that plan experiments, adapt models to new hospitals, and help researchers define patient cohorts.
-    examples:
-      - [MedAdaptAgent, /projects/medadaptagent.html]
-      - [CohortFlow, "https://openreview.net/forum?id=rzBrHpzNC4"]
+subtitle: Welcome to Hanxue's homepage!
+
+profile:
+  align: right
+  image: hanxue_pic.JPG
+  image_circular: False # crops the image to make it circular
+  more_info: >
+    <p>hanxue.gu@ucsf.edu</p>
+    <p>UCSF Radiology</p>
+    <p>San Francisco, CA</p>
+
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
+
 announcements:
-  limit: 4
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: 5 # leave blank to include all the news in the `_news` folder
+
+latest_posts:
+  enabled: true
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  limit: 3 # leave blank to include all the blog posts
 ---
 
-I develop AI that brings together medical images and clinical records to understand how disease progresses and predict patient outcomes.
+I’m a Postdoctoral Scholar in the Department of Radiology and Biomedical Imaging at [UCSF](https://radiology.ucsf.edu/people/hanxue-gu). I study how AI can help clinicians interpret medical images and understand how a patient’s health changes over time.
 
-I earned my Ph.D. in Electrical and Computer Engineering at Duke University, advised by [Maciej A. Mazurowski](https://sites.duke.edu/mazurowski/). My earlier work at the [Martinos Center](https://www.martinos.org/) focused on optical image reconstruction. I received my bachelor's degree from Zhejiang University.
+My research spans [vision-language models](https://openreview.net/forum?id=PlTvk9ITIw), [longitudinal tracking](/projects/longitudinal-imaging.html), [clinical outcome prediction](https://doi.org/10.1097/js9.0000000000005737), and [agentic AI systems](/projects/medadaptagent.html). I’m especially interested in how models connect scans with clinical notes, recognize changes across visits, and adapt to new hospitals.
+
+I earned my Ph.D. in Electrical and Computer Engineering at Duke University, where I was advised by [Prof. Maciej A. Mazurowski](https://sites.duke.edu/mazurowski/) through the [Duke Spark Initiative](https://spark.duke.edu/). Before Duke, I spent a year at the [Martinos Center for Biomedical Imaging](https://www.martinos.org/) at Massachusetts General Hospital working on optical image reconstruction. I received my bachelor’s degree from Zhejiang University.
+
+You can find my papers on [Google Scholar](https://scholar.google.com/citations?user=aGjCpQUAAAAJ&hl=en) and code for my [projects](/projects/) on [GitHub](https://github.com/Guhanxue).
+
+I’m always happy to chat about research and collaborations. Feel free to [email me](mailto:hanxue.gu@ucsf.edu) or connect on [LinkedIn](https://www.linkedin.com/in/hanxue-gu-24882a22a/).

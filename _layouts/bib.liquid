@@ -25,9 +25,6 @@
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
         {% endif %}
       {% endif %}
-      {% unless entry.preview or entry.abbr %}
-        <span class="venue-label">{% if entry.note %}{{ entry.note }}{% elsif entry.journal contains 'arXiv' %}Preprint{% elsif entry.booktitle contains 'Challenge' %}Challenge{% elsif entry.booktitle contains 'Workshop' or entry.booktitle contains 'ML4PS' %}Workshop{% elsif entry.booktitle %}Conference{% else %}Journal{% endif %}</span>
-      {% endunless %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
@@ -49,7 +46,7 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-10{% else %}col-12{% endif %}">
+  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
@@ -186,7 +183,7 @@
       {{ periodical | strip }}
     </div>
     <div class="periodical">
-      {% if entry.preview or entry.abbr %}{{ entry.note | strip }}{% endif %}
+      {{ entry.note | strip }}
     </div>
 
     <!-- Links/Buttons -->
