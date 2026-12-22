@@ -6,7 +6,7 @@
     - name: Email
       value: hanxue.gu@ucsf.edu
     - name: Affiliation
-      value: Postdoctoral Scholar, UCSF Radiology and Biomedical Imaging
+      value: Postdoctoral Scholar, (AI)² Lab, UCSF Radiology and Biomedical Imaging
     - name: Languages
       value: English, Mandarin Chinese
     - name: Location
@@ -33,6 +33,12 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Postdoctoral Scholar
+      institution: (AI)² Lab, Department of Radiology and Biomedical Imaging, UCSF
+      year: Present
+      description:
+        - I work with Yang Yang and Kang Wang on AI for abdominal imaging and oncology.
+
     - title: Doctoral Researcher
       institution: Mazurowski Lab, Duke AI Health Spark Initiative, Duke University
       year: 2020 - 2025

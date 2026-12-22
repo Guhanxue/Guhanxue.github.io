@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a Postdoctoral Scholar in the Department of Radiology and Biomedical Imaging at [UCSF](https://radiology.ucsf.edu/people/hanxue-gu). I study how AI can help clinicians interpret medical images and understand how a patient’s health changes over time.
+I’m a Postdoctoral Scholar in the Department of Radiology and Biomedical Imaging at [UCSF](https://radiology.ucsf.edu/people/hanxue-gu). I work in the [(AI)² Lab](https://ucsf-ai-squared.github.io/people) (AI-enhanced Abdominal Imaging), co-led by Yang Yang and Kang Wang.
 
 My research spans [vision-language models](https://openreview.net/forum?id=PlTvk9ITIw), [longitudinal tracking](/projects/longitudinal-imaging.html), [clinical outcome prediction](https://doi.org/10.1097/js9.0000000000005737), and [agentic AI systems](/projects/medadaptagent.html). I’m especially interested in how models connect scans with clinical notes, recognize changes across visits, and adapt to new hospitals.
 

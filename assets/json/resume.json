@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Hanxue Gu",
-    "label": "Postdoctoral Scholar, UCSF Radiology and Biomedical Imaging",
+    "label": "Postdoctoral Scholar, (AI)² Lab, UCSF Radiology and Biomedical Imaging",
     "image": "",
     "email": "hanxue.gu@ucsf.edu",
     "phone": "+1 (919) 519-9793",
@@ -28,6 +28,12 @@
     ]
   },
   "work": [
+    {
+      "name": "(AI)² Lab, Department of Radiology and Biomedical Imaging, UCSF",
+      "position": "Postdoctoral Scholar",
+      "url": "https://ucsf-ai-squared.github.io/people",
+      "summary": "I work with Yang Yang and Kang Wang on AI for abdominal imaging and oncology."
+    },
     {
       "name": "Duke University - Mazurowski Lab, Duke AI Health Spark Initiative",
       "position": "Ph.D. Researcher",
